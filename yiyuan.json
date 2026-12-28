@@ -1,0 +1,266 @@
+{
+  "groups": {
+    "svip": {
+      "order": 10,
+      "name": {
+        "en": "SVIP Extreme Speed",
+        "zh-CN": "SVIP极速线路",
+        "zh-TW": "SVIP極速線路"
+      },
+      "badge_name": {
+        "en": "SVIP",
+        "zh-CN": "SVIP",
+        "zh-TW": "SVIP"
+      },
+      "description": {
+        "en": "Unlock nodes in all popular regions with exclusive access to premium high-speed dedicated routes. Designed for users seeking the ultimate experience, offering peak network performance with exceptional stability and speed.",
+        "zh-CN": "解锁所有热门地区节点，独享顶级高速专线服务。专为追求极致体验的用户打造，为您提供最稳定、极速的巅峰网络体验。",
+        "zh-TW": "解鎖所有熱門地區節點，獨享頂級高速專線服務。專為追求極致體驗的用戶打造，為您提供最穩定、極速的巔峰網路體驗。"
+      },
+      "emoji": "👑",
+      "color": {
+        "light": "#946000",
+        "dark": "#F2C94C"
+      },
+      "plan_names": [
+        "SVIP Daily",
+        "SVIP Weekly",
+        "SVIP Monthly",
+        "SVIP Yearly",
+        "SVIP按日计费",
+        "SVIP按周计费",
+        "SVIP按月计费",
+        "SVIP按年计费"
+      ],
+      "plan_name_translations": {
+        "SVIP Daily": {
+          "en": "SVIP · Daily",
+          "zh-CN": "SVIP会员 · 日付",
+          "zh-TW": "SVIP會員 · 日付"
+        },
+        "SVIP Weekly": {
+          "en": "SVIP · Weekly",
+          "zh-CN": "SVIP会员 · 周付",
+          "zh-TW": "SVIP會員 · 週付"
+        },
+        "SVIP Monthly": {
+          "en": "SVIP · Monthly",
+          "zh-CN": "SVIP会员 · 月付",
+          "zh-TW": "SVIP會員 · 月付"
+        },
+        "SVIP Yearly": {
+          "en": "SVIP · Yearly",
+          "zh-CN": "SVIP会员 · 年付",
+          "zh-TW": "SVIP會員 · 年付"
+        },
+        "SVIP按日计费": {
+          "en": "SVIP · Daily",
+          "zh-CN": "SVIP会员 · 日付",
+          "zh-TW": "SVIP會員 · 日付"
+        },
+        "SVIP按周计费": {
+          "en": "SVIP · Weekly",
+          "zh-CN": "SVIP会员 · 周付",
+          "zh-TW": "SVIP會員 · 週付"
+        },
+        "SVIP按月计费": {
+          "en": "SVIP · Monthly",
+          "zh-CN": "SVIP会员 · 月付",
+          "zh-TW": "SVIP會員 · 月付"
+        },
+        "SVIP按年计费": {
+          "en": "SVIP · Yearly",
+          "zh-CN": "SVIP会员 · 年付",
+          "zh-TW": "SVIP會員 · 年付"
+        }
+      }
+    },
+    "vip": {
+      "order": 20,
+      "name": {
+        "en": "VIP High-Speed",
+        "zh-CN": "VIP高速线路",
+        "zh-TW": "VIP高速線路"
+      },
+      "badge_name": {
+        "en": "VIP",
+        "zh-CN": "VIP",
+        "zh-TW": "VIP"
+      },
+      "description": {
+        "en": "Access nodes in selected popular regions and switch freely between VIP and Standard routes. A practical choice for everyday use, combining smooth speeds with great value.",
+        "zh-CN": "覆盖精选热门地区节点，支持VIP线路与标准线路灵活切换。轻松满足日常需求，兼顾流畅速度与高性价比的实用之选。",
+        "zh-TW": "涵蓋精選熱門地區節點，支援VIP線路與標準線路靈活切換。輕鬆滿足日常需求，兼顧流暢速度與高性價比的實用之選。"
+      },
+      "emoji": "💎",
+      "color": {
+        "light": "#1565C0",
+        "dark": "#7CB6FF"
+      },
+      "plan_names": [
+        "VIP Daily",
+        "VIP Weekly",
+        "VIP Monthly",
+        "VIP Yearly",
+        "VIP按日计费",
+        "VIP按周计费",
+        "VIP按月计费",
+        "VIP按年计费"
+      ],
+      "plan_name_translations": {
+        "VIP Daily": {
+          "en": "VIP · Daily",
+          "zh-CN": "VIP会员 · 日付",
+          "zh-TW": "VIP會員 · 日付"
+        },
+        "VIP Weekly": {
+          "en": "VIP · Weekly",
+          "zh-CN": "VIP会员 · 周付",
+          "zh-TW": "VIP會員 · 週付"
+        },
+        "VIP Monthly": {
+          "en": "VIP · Monthly",
+          "zh-CN": "VIP会员 · 月付",
+          "zh-TW": "VIP會員 · 月付"
+        },
+        "VIP Yearly": {
+          "en": "VIP · Yearly",
+          "zh-CN": "VIP会员 · 年付",
+          "zh-TW": "VIP會員 · 年付"
+        },
+        "VIP按日计费": {
+          "en": "VIP · Daily",
+          "zh-CN": "VIP会员 · 日付",
+          "zh-TW": "VIP會員 · 日付"
+        },
+        "VIP按周计费": {
+          "en": "VIP · Weekly",
+          "zh-CN": "VIP会员 · 周付",
+          "zh-TW": "VIP會員 · 週付"
+        },
+        "VIP按月计费": {
+          "en": "VIP · Monthly",
+          "zh-CN": "VIP会员 · 月付",
+          "zh-TW": "VIP會員 · 月付"
+        },
+        "VIP按年计费": {
+          "en": "VIP · Yearly",
+          "zh-CN": "VIP会员 · 年付",
+          "zh-TW": "VIP會員 · 年付"
+        }
+      }
+    },
+    "trial": {
+      "order": 25,
+      "name": {
+        "en": "VIP Trial",
+        "zh-CN": "VIP试用",
+        "zh-TW": "VIP試用"
+      },
+      "badge_name": {
+        "en": "VIP Trial",
+        "zh-CN": "VIP试用",
+        "zh-TW": "VIP試用"
+      },
+      "description": {
+        "en": "Explore the available trial plans.",
+        "zh-CN": "查看可用的试用套餐。",
+        "zh-TW": "查看可用的試用套餐。"
+      },
+      "emoji": "🎁",
+      "color": {
+        "light": "#1565C0",
+        "dark": "#7CB6FF"
+      },
+      "plan_names": [
+        "Register Gift"
+      ],
+      "plan_name_translations": {
+        "Register Gift": {
+          "en": "Registration Gift",
+          "zh-CN": "注册赠礼",
+          "zh-TW": "註冊贈禮"
+        }
+      }
+    },
+    "res": {
+      "order": 30,
+      "name": {
+        "en": "Residential",
+        "zh-CN": "家宽线路",
+        "zh-TW": "家寬線路"
+      },
+      "badge_name": {
+        "en": "Residential",
+        "zh-CN": "家宽",
+        "zh-TW": "家寬"
+      },
+      "description": {
+        "en": "Choose a billing period for your Residential plan.",
+        "zh-CN": "选择家宽套餐的计费周期。",
+        "zh-TW": "選擇家寬套餐的計費週期。"
+      },
+      "emoji": "🏠",
+      "color": {
+        "light": "#1565C0",
+        "dark": "#7CB6FF"
+      }
+    },
+    "free": {
+      "order": 40,
+      "name": {
+        "en": "Free Route",
+        "zh-CN": "免费线路",
+        "zh-TW": "免費線路"
+      },
+      "badge_name": {
+        "en": "Free",
+        "zh-CN": "免费版",
+        "zh-TW": "免費版"
+      },
+      "description": {
+        "en": "Explore the available free plans.",
+        "zh-CN": "查看可用的免费套餐。",
+        "zh-TW": "查看可用的免費套餐。"
+      },
+      "emoji": "🌱",
+      "color": {
+        "light": "#1565C0",
+        "dark": "#7CB6FF"
+      },
+      "plan_names": [
+        "Free Claim"
+      ],
+      "plan_name_translations": {
+        "Free Claim": {
+          "en": "Free Plan",
+          "zh-CN": "免费套餐",
+          "zh-TW": "免費套餐"
+        }
+      }
+    },
+    "standard": {
+      "order": 2147483647,
+      "name": {
+        "en": "VIP Standard",
+        "zh-CN": "VIP标准线路",
+        "zh-TW": "VIP標準線路"
+      },
+      "badge_name": {
+        "en": "Standard",
+        "zh-CN": "标准",
+        "zh-TW": "標準"
+      },
+      "description": {
+        "en": "Choose a billing period for your Standard plan.",
+        "zh-CN": "选择标准套餐的计费周期。",
+        "zh-TW": "選擇標準套餐的計費週期。"
+      },
+      "emoji": "🌐",
+      "color": {
+        "light": "#171717",
+        "dark": "#F3F7FF"
+      }
+    }
+  }
+}
